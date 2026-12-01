@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "papers": 15,
+ "papers": 16,
  "dois": [
   "10.1016/j.ijhydene.2017.10.025",
   "10.1016/j.isci.2024.109531",
@@ -16,6 +16,7 @@
   "10.1146/annurev-marine-040824-032008",
   "10.1186/s40168-025-02229-0",
   "10.1186/s40168-026-02411-y",
+  "10.3389/fmicb.2026.1991883",
   "10.64898/2026.02.09.704904",
   "10.64898/2026.11.03.763332"
  ],
@@ -23,7 +24,7 @@
   {
    "name": "UNSW Sydney",
    "country": "AU",
-   "papers": 13,
+   "papers": 14,
    "city": "Sydney",
    "lat": -33.86785,
    "lon": 151.20732
@@ -31,7 +32,7 @@
   {
    "name": "King Abdullah University of Science and Technology",
    "country": "SA",
-   "papers": 9,
+   "papers": 10,
    "city": "Thuwal",
    "lat": 22.3095,
    "lon": 39.1042
@@ -47,7 +48,7 @@
   {
    "name": "The University of Sydney",
    "country": "AU",
-   "papers": 5,
+   "papers": 6,
    "city": "Sydney",
    "lat": -33.86785,
    "lon": 151.20732
@@ -77,12 +78,20 @@
    "lon": -46.63611
   },
   {
-   "name": "University of Technology Sydney",
-   "country": "AU",
-   "papers": 1,
-   "city": "Sydney",
-   "lat": -33.86785,
-   "lon": 151.20732
+   "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+   "country": "DE",
+   "papers": 2,
+   "city": "Kiel",
+   "lat": 54.32133,
+   "lon": 10.13489
+  },
+  {
+   "name": "Christian-Albrechts-Universität zu Kiel",
+   "country": "DE",
+   "papers": 2,
+   "city": "Kiel",
+   "lat": 54.32133,
+   "lon": 10.13489
   },
   {
    "name": "Universidade Unigranrio",
@@ -141,6 +150,14 @@
    "lon": 12.50378
   },
   {
+   "name": "University of Technology Sydney",
+   "country": "AU",
+   "papers": 1,
+   "city": "Sydney",
+   "lat": -33.86785,
+   "lon": 151.20732
+  },
+  {
    "name": "Université de Perpignan",
    "country": "FR",
    "papers": 1,
@@ -155,22 +172,6 @@
    "city": "Perpignan",
    "lat": 42.69764,
    "lon": 2.89541
-  },
-  {
-   "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
-   "country": "DE",
-   "papers": 1,
-   "city": "Kiel",
-   "lat": 54.32133,
-   "lon": 10.13489
-  },
-  {
-   "name": "Christian-Albrechts-Universität zu Kiel",
-   "country": "DE",
-   "papers": 1,
-   "city": "Kiel",
-   "lat": 54.32133,
-   "lon": 10.13489
   }
  ]
 }
