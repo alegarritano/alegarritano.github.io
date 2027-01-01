@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex",
- "papers": 16,
+ "papers": 17,
  "dois": [
   "10.1016/j.ijhydene.2017.10.025",
   "10.1016/j.isci.2024.109531",
@@ -13,11 +13,11 @@
   "10.1093/ismejo/wrae197",
   "10.1093/pnasnexus/pgac226",
   "10.1093/sumbio/qvag048",
+  "10.1128/spectrum.00922-26",
   "10.1146/annurev-marine-040824-032008",
   "10.1186/s40168-025-02229-0",
   "10.1186/s40168-026-02411-y",
   "10.3389/fmicb.2026.1991883",
-  "10.64898/2026.02.09.704904",
   "10.64898/2026.11.03.763332"
  ],
  "institutions": [
@@ -48,7 +48,7 @@
   {
    "name": "The University of Sydney",
    "country": "AU",
-   "papers": 6,
+   "papers": 7,
    "city": "Sydney",
    "lat": -33.86785,
    "lon": 151.20732
@@ -68,6 +68,14 @@
    "city": "Rio de Janeiro",
    "lat": -22.90642,
    "lon": -43.18223
+  },
+  {
+   "name": "Ministry of Science, Technology and Innovation",
+   "country": "BR",
+   "papers": 2,
+   "city": "Brasília",
+   "lat": -15.77972,
+   "lon": -47.92972
   },
   {
    "name": "Universidade de São Paulo",
